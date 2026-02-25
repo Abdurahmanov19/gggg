@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+.container{
+    max-width: 1161px;
+    background: rgba(252, 239, 228, 1);
+}
+.first-title{
+    color: rgba(39, 38, 38, 1);
+    font-family: Montserrat,sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 59px;
+    text-align: left;
+}
+.first-flowers-text {
+    color: rgba(39, 38, 38, 1);
+    font-family: Montserrat, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    text-align: left;
+}
